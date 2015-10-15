@@ -2,3 +2,7 @@
 * [Course Addenda](Course-Addenda)
 * [Common Course Site](http://scs.senecac.on.ca/~ipc144)
 * [My Notes](https://www.gitbook.com/book/cathyatseneca/introduction-to-programming-using-c)
+
+## Practice
+
+* [https://github.com/cathyatseneca/ipc144-w13/wiki/Practice-test-1 Practice Test 1] - the [https://github.com/cathyatseneca/ipc144-w13/wiki/Solution-to-practice-test1 solution to practice test1]
