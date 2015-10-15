@@ -5,4 +5,4 @@
 
 ## Practice
 
-* [[https://github.com/cathyatseneca/ipc144-w13/wiki/Practice-test-1 Practice Test 1]] - the [[https://github.com/cathyatseneca/ipc144-w13/wiki/Solution-to-practice-test1 solution to practice test1]]
+* [https://github.com/cathyatseneca/ipc144-w13/wiki/Practice-test-1](Practice Test 1) - the [https://github.com/cathyatseneca/ipc144-w13/wiki/Solution-to-practice-test1] (solution to practice test1)
