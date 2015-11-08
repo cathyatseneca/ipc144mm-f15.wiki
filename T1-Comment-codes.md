@@ -8,7 +8,12 @@ Q3:
 * F: Function does not ask for anything to be printed, so printing anything is wrong.  -3 
 * G: Function gets data through parameters.  Reading data from user is wrong -3
 * H: Severe syntax error  -1
-
+* I: cannot declare variable that is same name as function
+* J: No loop is needed as you are multiplying by number of cash trips. -2
+* K: need to add to variable to increase value stored.  Cannot just use =. -1
+* L: need && (and) not || (or) -1 each time
+* M: need || (or) not && (and) -1 each time
+* N: Variable is being used wrong semantically.  This is not a logical error or a syntactic error.  program "works".  However, your code changes the meaning of your variable (what is this storage suppose to store) part way which is generally not a good practice.  
 
 Q4: 
 
