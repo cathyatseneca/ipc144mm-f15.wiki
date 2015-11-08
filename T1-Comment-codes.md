@@ -7,7 +7,7 @@ Q3:
 * E: one category of fares not correctly handled -2 per category
 * F: Function does not ask for anything to be printed, so printing anything is wrong.  -3 
 * G: Function gets data through parameters.  Reading data from user is wrong -3
-
+* H: Severe syntax error  -1
 
 
 Q4: 
