@@ -27,3 +27,7 @@ Q4:
 * F: assignment operator, variable on left takes on vale of variable on right.  It is not correct to flip it. -1
 * G: A return in a loop will terminate the function.  In this case the main function (the entire program) will end as soon as that statement is hit -2
 * H: A loop is needed in order to continue guesses, your code will execute only once.  This is a big bug. -5
+* I: Logical error -3
+* J: Use a while() not a for() as the controls for the loop isn't done by counting.  
+* K: loop control error -3
+* L: major syntax error -2
