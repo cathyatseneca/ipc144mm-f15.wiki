@@ -21,3 +21,9 @@ Q4:
 
 * A: number of guesses not tallied wrongly or not at all -1
 * B: prompt and read must be repeated in loop in order for loop to not be infinite -2
+* C: not necessary to check if guess == value after loop because if it wasn't, your code would never get out of the loop, so statement is always true. 
+* D: must intiailize number of tries -1
+* E: If you declare a variable within a loop, the variable is valid only while in the loop.  After the loop, the variable is no longer in scope
+* F: assignment operator, variable on left takes on vale of variable on right.  It is not correct to flip it. -1
+* G: A return in a loop will terminate the function.  In this case the main function (the entire program) will end as soon as that statement is hit -2
+* H: A loop is needed in order to continue guesses, your code will execute only once.  This is a big bug. -5
