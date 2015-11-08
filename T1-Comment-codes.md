@@ -14,6 +14,8 @@ Q3:
 * L: need && (and) not || (or) -1 each time
 * M: need || (or) not && (and) -1 each time
 * N: Variable is being used wrong semantically.  This is not a logical error or a syntactic error.  program "works".  However, your code changes the meaning of your variable (what is this storage suppose to store) part way which is generally not a good practice.  
+* O: Write a FUNCTION, not a program.  Writing an entire program when only a function is asked for does not meet specifications and is wrong. -1
+
 
 Q4: 
 
