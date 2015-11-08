@@ -6,6 +6,7 @@ Q3:
 * D: use of uninitialized variable/constants as if they had the correct values stored in them -3
 * E: one category of fares not correctly handled -2 per category
 * F: Function does not ask for anything to be printed, so printing anything is wrong.  -3 
+* G: Function gets data through parameters.  Reading data from user is wrong -3
 
 
 
