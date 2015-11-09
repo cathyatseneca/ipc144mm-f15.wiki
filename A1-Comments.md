@@ -1,0 +1,25 @@
+#### A: Indentation is wrong.  Indentation should be done so that the contents of each code block is further indented.  Once that block ends, content reverts to previous level of indentation.  Example below
+
+```
+...
+int a=5;
+int b=6;
+while (b > 10){ 
+    if (a > 10){
+        a = 5;
+        b = 6;
+    }
+    else{
+        a = 6; 
+        b = 5;
+    }
+    a = a+b;
+}
+
+#### B: You were suppose to use a constant not hard code the number 20 into your program:
+
+const int numToPrint = 20;
+...
+for (i=0;i<numToPrint;i++){
+   ...
+}
