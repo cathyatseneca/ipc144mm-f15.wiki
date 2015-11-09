@@ -15,7 +15,7 @@ while (b > 10){
     }
     a = a+b;
 }
-
+```
 #### B: You were suppose to use a constant not hard code the number 20 into your program:
 
 const int numToPrint = 20;
