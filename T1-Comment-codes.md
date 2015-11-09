@@ -31,3 +31,4 @@ Q4:
 * J: Use a while() not a for() as the controls for the loop isn't done by counting.  
 * K: loop control error -3
 * L: major syntax error -2
+* M: if/else needed to check if guess is above or below the number.  This is a major logical error -5
