@@ -23,3 +23,12 @@ const int numToPrint = 20;
 for (i=0;i<numToPrint;i++){
    ...
 }
+
+#### C: Global variables are a bad idea.  These are variables declared outside of a function.  They lead to bad code.
+```
+int thisIsGlobal;
+int main(void){
+    int thisIsNotGlobal;
+     ....
+}
+```
