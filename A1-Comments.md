@@ -17,13 +17,13 @@ while (b > 10){
 }
 ```
 #### B: You were suppose to use a constant not hard code the number 20 into your program:
-
+```
 const int numToPrint = 20;
 ...
 for (i=0;i<numToPrint;i++){
    ...
 }
-
+```
 #### C: Global variables are a bad idea.  These are variables declared outside of a function.  They lead to bad code.
 ```
 int thisIsGlobal;
