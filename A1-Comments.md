@@ -32,3 +32,4 @@ int main(void){
      ....
 }
 ```
+#### E: Program needs a comment describing what it does.  It is better to do that than to document extensively in code. 
