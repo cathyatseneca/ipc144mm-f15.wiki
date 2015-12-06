@@ -1,4 +1,4 @@
-**Question 1: Programming **
+### Question 1: Programming
 Complete the following function.
 This function is passed an integer (value), an array (data), the size of the array (size) and 3 integer pointers (above,below,and equal).  It will count the number of values in the array that are higher than value, lower than value and equal to value and pass those values back through the pointers above, below and equal respectively.
 
