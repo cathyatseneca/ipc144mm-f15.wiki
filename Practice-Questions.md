@@ -1,6 +1,12 @@
 ### Question 1: Programming
 Complete the following function.
-This function is passed an integer (value), an array (data), the size of the array (size) and 3 integer pointers (above,below,and equal).  It will count the number of values in the array that are higher than value, lower than value and equal to value and pass those values back through the pointers above, below and equal respectively.
+The function aboveBelow is passed:
+* an integer (value)
+* an array (data)
+* the size of the array (size)  
+* 3 integer pointers (above,below,and equal). 
+
+It will count the number of values in the array that are higher than value, lower than value and equal to value and pass those values back through the pointers above, below and equal respectively.
 
 Sample main:  This is just an example showing how the function could be used.  It is not the only way that it may be used, your program must work to spec and not just on the data below.
 <pre>
@@ -30,5 +36,87 @@ void aboveBelow(int value, int data[],int size, int* above, int* below, int* equ
 
 
 
+}
+</pre>
+
+### Question 2
+
+What is the EXACT output of the following program? 
+<pre>
+#include <stdio.h>
+#include <string.h>
+
+void sunlight(char rose[],char clover[],int red){
+    int i;
+    int j=red-1;
+    for(i=red+1;i<red*2+1;i++){
+        rose[i]=clover[j--];
+    }
+    rose[red*2+1]='\0';
+}
+
+int main(void){
+    char leaf[5]="abcd";
+    char flower[8];
+    int numPetals=8;
+    if(numPetals % 2){
+        numPetals=2;
+    }
+    else{
+        numPetals=3;
+    }
+
+    printf("%d - %s\n",numPetals,leaf);
+
+    strcpy(flower,leaf);
+    printf("%s\n",flower);
+
+    sunlight(flower,leaf,numPetals);
+    printf("%s\n",flower);
+    return 0;
+}
+</pre>
+
+### Question 3:
+
+What is the EXACT output of the following program? 
+<pre>
+#include <stdio.h>	
+void show(int butterfly[],int sz){
+    int i;
+    for(i=0;i<sz;i++){
+        printf("%d ",butterfly[i]);
+    }
+    printf("\n");
+}
+
+void fly(int* a,int* b){
+   int tmp=*a;
+   *a=*b;
+   *b=tmp;
+}
+
+void flutter(int butterfly[],int sz){
+   int i,j;
+   for(i=0;i<sz-1;i++){
+       for(j=0;j<sz-1;j++){
+           if(butterfly[j] < butterfly[j+1]){
+               fly(&butterfly[j], &butterfly[j+1]);
+           }
+       }
+       show(butterfly,sz);
+   }          
+}
+
+int main(void){
+    int data[4]={23, 15, 36, 1000};
+    int i=0;
+    while(i<4){
+        show(data,i+1);
+        i++;
+    }                             
+    flutter(data,4);
+    show(data,4);
+    return 0;
 }
 </pre>
