@@ -42,7 +42,7 @@ void aboveBelow(int value, int data[],int size, int* above, int* below, int* equ
 ### Question 2
 
 What is the EXACT output of the following program? 
-<pre>
+```
 #include <stdio.h>
 #include <string.h>
 
@@ -75,8 +75,7 @@ int main(void){
     printf("%s\n",flower);
     return 0;
 }
-</pre>
-
+```
 ### Question 3:
 
 What is the EXACT output of the following program? 
