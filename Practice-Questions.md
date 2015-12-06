@@ -167,3 +167,28 @@ int main(void){
     return 0;
 }
 ```
+
+### Question 5
+
+#### Part 1 (10 marks): Write the following function
+
+```
+int countChar(const char string[], char letter);
+```
+This function is passed a null terminated character string and a single character.  It will return the number times letter occurs in string.  If letter is alphabetic, then both an upper case and lower case version of letter is considered a match.  If it is not alphabetic, then it must be an exact match to be considered a match. .  Note that the string is const, meaning that you will not be able to alter the string in any way.
+
+For example:
+```
+countChar("Glunk! glunk! went the little green frog!",'g');  //will return 4 because there are 4 g's in the string
+
+countChar("Glunk! glunk! went the little green frog!",'!');  //will return 3 because there are 3 g's in the string
+```
+#### Part 2 (10 marks): Write the following function:
+```
+char mostCommon(const char string[]);
+```
+This function is passed a null terminated character string.  It returns the lower case version of the most common alphabetic character in the string.  Note that the string is const, meaning that you will not be able to alter the string in any way.
+```
+mostCommon("Glunk! glunk! went the little green frog!");// returns the character 'e' because there are more 'e's than any 
+other alphabetic character in that string.
+```
