@@ -79,7 +79,7 @@ int main(void){
 ### Question 3:
 
 What is the EXACT output of the following program? 
-<pre>
+```
 #include <stdio.h>	
 void show(int butterfly[],int sz){
     int i;
@@ -118,4 +118,4 @@ int main(void){
     show(data,4);
     return 0;
 }
-</pre>
+```
