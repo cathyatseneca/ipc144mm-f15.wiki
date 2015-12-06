@@ -119,3 +119,51 @@ int main(void){
     return 0;
 }
 ```
+
+Question 4:
+
+What is the EXACT output of the following program?
+
+```
+#include <stdio.h>
+
+void brew(int drink[], int liquid, int* sugar){
+    drink[*sugar]=liquid;
+    *sugar = *sugar + 1;
+}
+void show(int array[],int size){
+    int i;
+    for(i=0;i<size;i++){
+        printf("%d ",array[i]);
+    }
+    printf("\n");
+}
+int main(void){
+    //fill in blanks with last 4 digits of your student number
+    int tea[4] = {___,____,____,____};
+    int cream = 0;
+    int coffee[6];
+    int i;
+    int v;
+    printf("cream: %d\n",cream);
+    show(tea,4);
+
+    v = tea[0] * tea[1] + tea[2] / tea[3];
+    printf("%d\n",v);
+
+    brew(coffee,v,&cream);
+    printf("cream: %d\n",cream);
+    show(coffee,cream);
+
+    for (i = 3;i>=0;i--){
+        brew(coffee,tea[i],&cream);
+        printf("cream: %d\n",cream);
+        show(coffee,cream);
+    }
+
+    brew(coffee,tea[0]%3,&cream);
+    printf("cream: %d\n",cream);
+    show(coffee,cream);
+    return 0;
+}
+```
