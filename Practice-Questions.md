@@ -139,8 +139,7 @@ void show(int array[],int size){
     printf("\n");
 }
 int main(void){
-    //fill in blanks with last 4 digits of your student number
-    int tea[4] = {___,____,____,____};
+    int tea[4] = {6,9,4,3};
     int cream = 0;
     int coffee[6];
     int i;
@@ -192,3 +191,4 @@ This function is passed a null terminated character string.  It returns the lowe
 mostCommon("Glunk! glunk! went the little green frog!");// returns the character 'e' because there are more 'e's than any 
 other alphabetic character in that string.
 ```
+
