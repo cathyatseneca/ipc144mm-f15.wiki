@@ -120,7 +120,7 @@ int main(void){
 }
 ```
 
-Question 4:
+### Question 4:
 
 What is the EXACT output of the following program?
 
