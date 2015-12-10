@@ -1,3 +1,6 @@
+What is the exact output of the following walkthrough:
+
+```c
 #include <stdio.h>
 struct Flower{
   int colour_[10];
@@ -40,3 +43,4 @@ int main(void){
       display(&orchid);
     }
 }
+```
